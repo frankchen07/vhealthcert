@@ -113,8 +113,9 @@ Applicants must obtain certificates issued by the government authorities of the 
 （4）Date of blood sampling for a rabies antibody test, antibody titer, and name of the designated laboratory［→Step3］
 （5）Result and date of clinical inspection（pre-export inspection） ［→Step 6］
 By using a recommended certification form (Form AC), it possible to fill in the required information without any omissions.
-Form AC(PDF : 75KB) EXCEL (36KB)
-ATTACH(PDF : 53KB) EXCEL (29KB)
+For the time being, the forms output by NACCS follow different specifications, but both are acceptable.
+Form AC(PDF : 386KB) (EXCEL：35KB)
+ATTACH(PDF : 276KB) (EXCEL：28KB)
 Sample(Form AC) (PDF : 218KB)
 (How to fill out Form AC)
 1. The private veterinarian fills in the Form AC. Then it must be endorsed by the government authorities of the exporting country. In some countries, the government veterinarian would both fill in the Form AC and issue the certificate.

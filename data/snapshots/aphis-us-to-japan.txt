@@ -4,7 +4,7 @@ Travel With a Pet
 Take a Pet From The United States To Another Country (Export)
 Pet Travel From the United States to Japan
 Pet Travel From the United States to Japan
-Last Modified: July 30, 2025
+Last Modified: December 01, 2026
 Electronic Signature ACCEPTED; Digital Endorsement for SOME COMMODITIES ONLY
 For Accredited Veterinarians: Electronic signature ACCEPTED
 For APHIS VMO: Digital endorsement for SOME COMMODITIES ONLY
@@ -77,6 +77,7 @@ the animal had a rabies antibody titer of at least 0.5 IU/ml on a serum sample c
 Expand All
 Collapse All
 Dogs and cats must be vaccinated against rabies twice or more after the microchip implanting.
+Note: Live Virus and RNA vaccines are NOT permitted.
 First rabies vaccination
 At least 91 days old at the time of vaccination（the date of birth is counted as day 0）
 After the microchip implanting（including the same day of implanting）
