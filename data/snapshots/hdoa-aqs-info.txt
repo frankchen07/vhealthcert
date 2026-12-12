@@ -11,12 +11,13 @@ Prohibited Animals:
 The regulation of animal breeds and species that are permitted to enter Hawai‘i is under Plant Quarantine Branch jurisdiction and administrative rules. Non-domestic dogs and cats and hybrids such as wolf, wolf cross, Dingo, Bengal, Savannah, etc. are prohibited under Plant Quarantine (PQ) law. Refer to Plant Quarantine’s animal guidelines for importation.
 Puppies and Kittens:
 Due to the minimum amount of time needed to prepare a puppy or kitten to meet the requirements of the 5 Day Or Less program, a newborn puppy or kitten will be about 6 months of age by the time the preparations are completed. Puppies and kittens not able to meet all of the requirements for the 5 Day Or Less program will be quarantined for 120 days.
-New World Screwworm was detected in the United States on June 3, 2026.
-Since then, there have been detections in cattle, goat, a dog, and a sheep in Texas and New Mexico.
-Current information is available at:
+New World Screwworm (NWS) was detected in the United States on June 3, 2026, with subsequent detections in livestock, pets, birds, and wildlife species in Texas, New Mexico, and Arizona.
+All animals require a CVI (certificate of veterinary inspection or health certificate) for importation into Hawaii, including dogs and cats. The CVI must have a certifying statement: “All animals were inspected and found free of evidence of New World Screwworm infestation”.
+All animals originating from an NWS infested zone must comply with the originating state’s movement requirements and be issued a movement certificate/pre-movement permit.
+If your pet is traveling from an NWS-affected state, treat dogs and cats within 14 days of arrival under veterinary supervision with a long-acting parasiticide approved to prevent and treat New World Screwworm at a concentration effective to kill ticks and New World Screwworm larvae. The product used, dose rate, and date of administration must be listed on the CVI.
+For current information, visit the USDA APHS New World Screwworm website:
 https://www.aphis.usda.gov/animals/animal-health/livestock-and-poultry-disease/stop-screwworm
-https://www.tahc.texas.gov/emergency/nws.html
-All animals requiring a CVI for importation into Hawaii must have a certifying statement: “All animals were inspected and found free of evidence of New World Screwworm infestation.”
+https://www.fda.gov/animal-veterinary/safety-health/fda-conditionally-approved-and-authorized-animal-drug-options-new-world-screwworm
 * * * * * * * * * * * * * * * * * * * * * * * * * * * * * *
 CONTACT INFO:
 Email us: [email protected]
