@@ -1,69 +1,69 @@
 {
   "aphis-dog-disease-status": {
-    "lastAttempt": "2026-12-18T17:57:03.369Z",
-    "lastOk": "2026-12-18T17:57:03.369Z",
+    "lastAttempt": "2026-12-19T17:24:50.036Z",
+    "lastOk": "2026-12-19T17:24:50.036Z",
     "ok": true,
     "hash": "a5f6ecd9abef3a9d",
     "missingExcerpts": []
   },
   "aphis-dog-import": {
-    "lastAttempt": "2026-12-18T17:57:03.369Z",
-    "lastOk": "2026-12-18T17:57:03.369Z",
+    "lastAttempt": "2026-12-19T17:24:50.036Z",
+    "lastOk": "2026-12-19T17:24:50.036Z",
     "ok": true,
     "hash": "50ec73b47aae8c70",
     "missingExcerpts": []
   },
   "aphis-us-to-france": {
-    "lastAttempt": "2026-12-18T17:57:03.369Z",
-    "lastOk": "2026-12-18T17:57:03.369Z",
+    "lastAttempt": "2026-12-19T17:24:50.036Z",
+    "lastOk": "2026-12-19T17:24:50.036Z",
     "ok": true,
     "hash": "50dafb03a902b7b7",
     "missingExcerpts": []
   },
   "aphis-us-to-japan": {
-    "lastAttempt": "2026-12-18T17:57:03.369Z",
-    "lastOk": "2026-12-18T17:57:03.369Z",
+    "lastAttempt": "2026-12-19T17:24:50.036Z",
+    "lastOk": "2026-12-19T17:24:50.036Z",
     "ok": true,
     "hash": "88fe52a595cca47d",
     "missingExcerpts": []
   },
   "cdc-bringing-animals": {
-    "lastAttempt": "2026-12-18T17:57:03.369Z",
-    "lastOk": "2026-12-18T17:57:03.369Z",
+    "lastAttempt": "2026-12-19T17:24:50.036Z",
+    "lastOk": "2026-12-19T17:24:50.036Z",
     "ok": true,
     "hash": "ca456b60df131763",
     "missingExcerpts": []
   },
   "cdc-dogs-high-risk-list": {
-    "lastAttempt": "2026-12-18T17:57:03.369Z",
-    "lastOk": "2026-12-18T17:57:03.369Z",
+    "lastAttempt": "2026-12-19T17:24:50.036Z",
+    "lastOk": "2026-12-19T17:24:50.036Z",
     "ok": true,
     "hash": "8367f258407b082f",
     "missingExcerpts": []
   },
   "cdc-dogs-low-risk": {
-    "lastAttempt": "2026-12-18T17:57:03.369Z",
-    "lastOk": "2026-12-18T17:57:03.369Z",
+    "lastAttempt": "2026-12-19T17:24:50.036Z",
+    "lastOk": "2026-12-19T17:24:50.036Z",
     "ok": true,
     "hash": "eb296f1fec560781",
     "missingExcerpts": []
   },
   "cdfa-entry": {
-    "lastAttempt": "2026-12-18T17:57:03.369Z",
-    "lastOk": "2026-12-18T17:57:03.369Z",
+    "lastAttempt": "2026-12-19T17:24:50.036Z",
+    "lastOk": "2026-12-19T17:24:50.036Z",
     "ok": true,
     "hash": "9f46508bfe4e847a",
     "missingExcerpts": []
   },
   "cdfa-transport-guide": {
-    "lastAttempt": "2026-12-18T17:57:03.369Z",
-    "lastOk": "2026-12-18T17:57:03.369Z",
+    "lastAttempt": "2026-12-19T17:24:50.036Z",
+    "lastOk": "2026-12-19T17:24:50.036Z",
     "ok": true,
     "hash": "60686d8085f858b2",
     "missingExcerpts": []
   },
   "cdph-pet-import": {
-    "lastAttempt": "2026-12-18T17:57:03.369Z",
+    "lastAttempt": "2026-12-19T17:24:50.036Z",
     "lastOk": "2026-12-15T10:25:37.256Z",
     "ok": false,
     "error": "Selector \"#DeltaPlaceHolderMain\" matched no element",
@@ -71,29 +71,29 @@
     "missingExcerpts": []
   },
   "ec-pets-listed-countries": {
-    "lastAttempt": "2026-12-18T17:57:03.369Z",
-    "lastOk": "2026-12-18T17:57:03.369Z",
+    "lastAttempt": "2026-12-19T17:24:50.036Z",
+    "lastOk": "2026-12-19T17:24:50.036Z",
     "ok": true,
     "hash": "6581df11d7984685",
     "missingExcerpts": []
   },
   "ec-pets-non-eu": {
-    "lastAttempt": "2026-12-18T17:57:03.369Z",
-    "lastOk": "2026-12-18T17:57:03.369Z",
+    "lastAttempt": "2026-12-19T17:24:50.036Z",
+    "lastOk": "2026-12-19T17:24:50.036Z",
     "ok": true,
     "hash": "a7df6f3e66cc7366",
     "missingExcerpts": []
   },
   "fr-sp-dog-categories": {
-    "lastAttempt": "2026-12-18T17:57:03.369Z",
-    "lastOk": "2026-12-18T17:57:03.369Z",
+    "lastAttempt": "2026-12-19T17:24:50.036Z",
+    "lastOk": "2026-12-19T17:24:50.036Z",
     "ok": true,
     "hash": "a22331764fddc0fc",
     "missingExcerpts": []
   },
   "hdoa-aqs-info": {
-    "lastAttempt": "2026-12-18T17:57:03.369Z",
-    "lastOk": "2026-12-18T17:57:03.369Z",
+    "lastAttempt": "2026-12-19T17:24:50.036Z",
+    "lastOk": "2026-12-19T17:24:50.036Z",
     "ok": true,
     "hash": "ee958d7cc2cba561",
     "missingExcerpts": [
@@ -101,15 +101,15 @@
     ]
   },
   "hdoa-checklist-1": {
-    "lastAttempt": "2026-12-18T17:57:03.369Z",
-    "lastOk": "2026-12-18T17:57:03.369Z",
+    "lastAttempt": "2026-12-19T17:24:50.036Z",
+    "lastOk": "2026-12-19T17:24:50.036Z",
     "ok": true,
     "hash": "ae968c4e57cc459d",
     "missingExcerpts": []
   },
   "jp-aqs-nondesignated": {
-    "lastAttempt": "2026-12-18T17:57:03.369Z",
-    "lastOk": "2026-12-18T17:57:03.369Z",
+    "lastAttempt": "2026-12-19T17:24:50.036Z",
+    "lastOk": "2026-12-19T17:24:50.036Z",
     "ok": true,
     "hash": "56678f8f871291c0",
     "missingExcerpts": [
